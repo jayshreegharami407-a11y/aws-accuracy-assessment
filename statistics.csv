@@ -1,0 +1,5 @@
+parameter,r2,mae,rmse
+rainfall,-3.424,7.5,10.28
+temperature,0.971,0.3,0.37
+rh,0.913,2.33,2.58
+mslp,0.872,0.33,0.4

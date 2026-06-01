@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>AWS Accuracy Assessment</title>
+
+<link
+rel="stylesheet"
+href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="main">
+
+<div class="card">
+
+<h1>
+
+🌦 AWS Accuracy Assessment
+
+</h1>
+
+<p>
+
+Compare AWS & Manual Weather Observations
+
+</p>
+
+<div class="info">
+
+Sheet 1 → AWS
+
+<br>
+
+Sheet 2 → Manual
+
+</div>
+
+<form
+action="/upload"
+method="POST"
+enctype="multipart/form-data">
+
+<input
+type="file"
+name="file"
+required>
+
+<button
+type="submit">
+
+Compare
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
